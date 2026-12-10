@@ -8,7 +8,7 @@
 
 # Project Screenshot
 
-![project Screenshot](./screenshot.png)
+![project Screenshot](./ss.png)
 
 # About
 
