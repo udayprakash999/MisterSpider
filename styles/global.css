@@ -35,14 +35,4 @@ button,
 a,
 .display {
   font-family: var(--font-display);
-  text-shadow: 1px 1px 2px var(--accent);
-  transition: all 0.1s ease;
-}
-h1:hover,
-h2:hover,
-h3:hover,
-button:hover,
-a:hover,
-.display:hover {
-  text-shadow: 1px 1px 2px var(--accent-hover);
 }

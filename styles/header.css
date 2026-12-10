@@ -9,7 +9,7 @@ header {
 .hero {
   position: absolute;
   inset: 0;
-  background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 1));
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 1));
   backdrop-filter: blur(2px);
 }
 .heroWrapper {
@@ -34,19 +34,45 @@ header {
 .heroContent {
   position: absolute;
   left: 0;
+  bottom: 15%;
   padding: 2rem;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  transform: translateY(-50%);
-  top: 50%;
 }
 .heroContent h3 {
-    font-size: 1.25rem;
     line-height: 1;
     text-shadow: none;
+    color: var(--accent);
+    font-weight: 300;
+    letter-spacing: 0.01rem;
+    font-style: italic;
 }
 .heroContent h1{
-    line-height: 1.1;
-    font-size: 5rem;
+    line-height: 0.9;
+    font-size: 9rem;
+    font-weight: 400;
+    letter-spacing: 0.1rem;
+    font-style: italic;
+    margin-bottom: 3rem;
+}
+.heroContent p{
+    margin-top: 1rem;
+    font-size: 1rem;
+    width: 70%;
+}
+.heroCTA{
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+.heroCTA span{
+    width: 1rem;
+    height: 1px;
+    background: var(--color);
+    transition: all 0.5s ease;
+}
+.heroCTA:hover span{
+    width: 3rem;
 }
