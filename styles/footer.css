@@ -84,3 +84,23 @@ footer {
   text-align: center;
   opacity: 0.6;
 }
+@media (max-width: 720px) {
+  footer {
+    height: 40vh;
+  }
+  .footer-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .footer-header h2 {
+    font-size: 2rem;
+  }
+  .footer-main {
+    display: none;
+  }
+  .footer-footer .disclaimer p {
+    width: 100%;
+
+  }
+}
