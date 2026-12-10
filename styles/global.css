@@ -20,6 +20,9 @@
   color: inherit;
   scroll-behavior: smooth;
 }
+html{
+  font-size: 100%;
+}
 html,
 body {
   width: 100%;
