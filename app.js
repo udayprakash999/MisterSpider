@@ -1,3 +1,50 @@
+const loadingTimeline = gsap.timeline();
+
+loadingTimeline.from(".app-wrapper", {
+  opacity: 0,
+  duration: 0.5,
+  delay: 1,
+});
+loadingTimeline.to("main, footer", {
+  display: "none",
+});
+loadingTimeline.from("header", {
+  y: "100%",
+  ease: "Power3.inOut",
+});
+loadingTimeline.from(".heroContent h3", {
+  x: -1000,
+  ease: "Power3.inOut",
+});
+loadingTimeline.from(".heroContent h1", {
+  x: -1000,
+  ease: "Power3.inOut",
+});
+loadingTimeline.from(".heroContent p", {
+  opacity: 0,
+  stagger: 0.2,
+  ease: "Power3.inOut",
+});
+loadingTimeline.from(".heroContent .heroCTA", {
+  x: -1000,
+  opacity: 0,
+  ease: "Power3.inOut",
+});
+loadingTimeline.from(
+  ".heroProfile",
+  {
+    x: 1000,
+    scale: 0.5,
+    opacity: 0,
+    duration: 1,
+    ease: "Power3.inOut",
+  },
+  "-=1.5s",
+);
+loadingTimeline.to("main, footer", {
+  display: "block",
+});
+
 const worksData = [
   {
     id: 1,

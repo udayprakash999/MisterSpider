@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oppsie! | MisterSpider</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .error-container {
+        width: 80%;
+        height: 100%;
+        margin: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+      }
+      .error-container h2 {
+        font-size: 3rem;
+        font-weight: 800;
+        color: var(--accent);
+        animation: err 1s ease-in-out infinite;
+    }
+    .error-container h3 {
+        font-size: 3rem;
+        font-weight: 300;
+        margin-top: 1rem;
+    }
+    @keyframes err {
+        0%{
+            color: var(--accent);
+        }
+        50%{
+            color: var(--accent-hover);
+        }
+        100%{
+            color: var(--accent);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="error-container">
+      <div>
+        <h2>ERROR!!</h2>
+        <h3>
+          Oops, Something went wrong, <br />
+          wanna look into it for me?
+        </h3>
+      </div>
+      <img src="./assets/err.gif" alt="" />
+    </div>
+  </body>
+</html>

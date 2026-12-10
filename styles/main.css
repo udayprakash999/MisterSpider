@@ -18,6 +18,18 @@ section {
   font-weight: 300;
   font-size: 1.05rem;
 }
+
+.cover{
+  height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cover img{
+  height: 90%;
+  width: auto;
+}
+
 /* Works Section */
 .workSection {
   width: 100%;
@@ -25,9 +37,13 @@ section {
   display: flex;
   flex-direction: column;
   align-items: center;
+  position: relative;
 }
 .workSection .sectionHeading {
   margin-bottom: 2rem;
+  height: 15vh;
+  display: flex;
+  align-items: flex-end;
 }
 .worksWrapper {
   width: 100%;
@@ -86,6 +102,17 @@ section {
   justify-content: center;
   gap: 2rem;
   margin: 10vh 0;
+  position: relative;
+}
+.skillsSection .skillsAvatar {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 20vh;
+}
+.skillsAvatar img {
+  height: 100%;
+  width: auto;
 }
 .skillsSection .sectionHeading {
   display: flex;
@@ -106,9 +133,12 @@ section {
   flex-direction: column;
   align-items: flex-start;
   justify-content: center;
-  padding: 1rem;
+  padding: 1rem 1.5rem;
   background: var(--bg);
   border: 1px solid var(--muted);
+}
+.skillCard .skillIcon {
+  font-size: 2rem;
 }
 .skillCard h3 {
   line-height: 2;
@@ -119,7 +149,40 @@ section {
   font-weight: 300;
 }
 
+/* News Section */
+.newsSection {
+  padding: 3rem 3rem;
+}
+.newsWrapper {
+  display: flex;
+  align-items: center;
+}
+.newsText {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 40%;
+}
+.newsText h3 {
+  font-size: 2rem;
+  font-weight: 400;
+  font-style: italic;
+}
+.newsText p {
+  font-style: italic;
+  font-size: 1.15rem;
+  font-weight: 300;
+}
+.newsProfile {
+  width: 55%;
+}
+.newsProfile img {
+  width: 100%;
+  height: auto;
+}
+
 /* About Section */
+
 .aboutSection {
   background:
     linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.9)),
