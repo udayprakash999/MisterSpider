@@ -52,12 +52,12 @@ section {
   line-height: 2;
 }
 .work p {
-  width: 60%;
+  width: 80%;
   font-size: 1rem;
   opacity: 0.8;
 }
 .work .workImage {
-  width: 480px;
+  width: 280px;
   position: absolute;
   opacity: 0;
   z-index: 200;

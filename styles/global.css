@@ -37,3 +37,6 @@ a,
 .display {
   font-family: var(--font-display);
 }
+::-webkit-scrollbar {
+  width: 0;
+}
